@@ -94,15 +94,13 @@ Random Forest ve Polynomial Logistic Regression ise churn sınıfını yakalama 
 ### 2. Decision Tree Görselleştirmesi
 
 
-**Decesion Tree algoritmasında karar vermek için kullanılan ağaç yapsının görselleştirilmesi root edges leaf yapıları net bir şekilde gözükmektedir**
+**Decesion Tree algoritmasında karar vermek için kullanılan ağaç yapsının görselleştirilmesi root node leaf yapıları net bir şekilde gözükmektedir**
 
 
 ![Decision Tree Visualization](images/decision_tree_visualization.png)
 
 
-
-> Bu kısmı sen dolduracaksın.
-
+gini yani trees de node mu yoksa leaf mi olucağını karar vermemizi sağlayan parametre sayesinde elimizdeki yapıyı elde ederiz
 ---
 
 ## Sonuç
